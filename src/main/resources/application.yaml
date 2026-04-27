@@ -28,7 +28,7 @@ spring:
 
 # Server
 server:
-  port: 8080
+  port: 7000
 
 # JWT
 jwt:
