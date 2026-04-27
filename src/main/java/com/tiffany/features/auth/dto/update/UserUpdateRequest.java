@@ -1,0 +1,27 @@
+package com.tiffany.features.auth.dto.update;
+
+import com.tiffany.enums.user.*;
+import com.tiffany.features.auth.dto.request.*;
+import lombok.Data;
+
+import java.time.LocalDate;
+import java.util.UUID;
+
+@Data
+public class UserUpdateRequest {
+
+    // Account
+    private AccountStatus accountStatus;
+    private UserRole userRole;
+    private String remark;
+
+    // Personal
+    private String email;
+    private String firstName;
+    private String lastName;
+    private String nickname;
+    private Gender gender;
+    private LocalDate dateOfBirth;
+    private String phoneNumber;
+    private String profileImageUrl;
+}
